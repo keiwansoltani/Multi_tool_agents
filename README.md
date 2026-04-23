@@ -1,4 +1,4 @@
-# Google ADK for Beginners - DataCamp Tutorial
+# Google ADK for Beginners
 
 🚀 **Welcome to the comprehensive journey through Google Agent Development Kit (ADK)!**
 
@@ -94,14 +94,6 @@ agent_name/
 - [DataCamp Blog: AI Agents](https://www.datacamp.com/blog/ai-agents)
 - [DataCamp Course: Building AI Agents with Google ADK](http://datacamp.com/courses/building-ai-agents-with-google-adk)
 - [Google ADK Documentation](https://google.github.io/adk-docs/)
-
-## 🤝 Contributing
-
-This is a learning project for the DataCamp Google ADK Tutorial. Feel free to experiment with the agents and extend their capabilities!
-
-## 📄 License
-
-This project is part of the DataCamp Google ADK for Beginners Tutorial.
 
 ---
 
